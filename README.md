@@ -3,10 +3,10 @@
 ## Developed By
 Mahak Sharma
 
-## Introduction
-The aim of this project is to estimate airline ticket prices using machine learning algorithms. The project analyzes different flight-related factors such as airline company, destination, source city, duration, total stops, and journey date to predict airfare prices.
+## Project Goal
+This project focuses on predicting airfare prices by analyzing travel details such as airline, source city, destination, stops, and journey duration.
 
-## Project Workflow
+## working Process
 1. Data collection and preprocessing
 2. Data cleaning and handling missing values
 3. Feature engineering
@@ -22,7 +22,7 @@ The aim of this project is to estimate airline ticket prices using machine learn
 - Seaborn
 - Scikit-learn
 
-## Outcome
+## Final results
 The trained model provides accurate airfare predictions and helps understand how different travel factors affect ticket prices.
 
 ## Future Improvements
